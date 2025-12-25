@@ -1,0 +1,5 @@
+{
+  "name": "GiftTracker",
+  "description": "A thoughtful gift tracking application to manage gift ideas, purchases, and giving status across different events and recipients.",
+  "requestFramePermissions": []
+}
